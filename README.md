@@ -96,3 +96,25 @@ Replace SharedMemory.publish with timestamped ROS 2 or radio updates, map ESP32 
 into grid coordinates, and run inference on Pi or Jetson. A separate onboard controller
 must validate freshness and feasibility before converting grid goals to PX4, ArduPilot
 or dog navigation commands. No motors, dynamics, physical deployment or hardware testing.
+## Live joint balance
+
+Run `.\.venv\Scripts\python.exe live_balance.py` from the project root.
+The first two seconds are stationary. The team then walks until second 10 and settles.
+W toggles continuous walking over the timed demo, D pushes the drone, K nudges the dog,
+Space pauses, R resets and Esc exits. The live demo waits for manual disturbances.
+
+Run `.\.venv\Scripts\python.exe balance.py` to record 12 seconds including a drone
+impulse at second 5. From the same directory run
+`.venv\blender-4.2.3-windows-x64\blender.exe -b --factory-startup --python-exit-code 1 -P visualization/balance_blender.py`
+to regenerate results/balance.blend and the preview. Open the blend and press Space.
+The portable executable is local to this laptop. Substitute your Blender 4.2 executable elsewhere.
+
+Pymunk steps at 240 Hz. Four hip/knee pairs track diagonal gait targets via bounded
+motors. Differential thrust controls drone pitch and height with a 0.55 m trailing
+offset and a 1.45 m altitude. Either robot can suspend walking. The shared hysteresis
+thresholds are 0.16 to pause and 0.07 to resume for position errors in metres or
+pitch errors in radians. The 30 fps Blender replay projects recorded planar motion
+into 3D. The controller uses exact simulated state and flat ground. Roll, yaw,
+lateral falls and real motor dynamics require independent validation. This demo
+uses feedback control independently of the rescue PPO checkpoints.
+
