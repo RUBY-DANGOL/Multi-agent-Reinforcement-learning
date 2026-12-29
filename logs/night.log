@@ -1,0 +1,284 @@
+20261228-212841 22192 Namespace(hours=8, steps=None, resume=None, level=1, seed=77)
+Using cpu device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+Logging to logs\20261228-212841\PPO_0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 76.9        |
+|    ep_rew_mean          | -1.25       |
+| time/                   |             |
+|    fps                  | 355         |
+|    iterations           | 5           |
+|    time_elapsed         | 28          |
+|    total_timesteps      | 10240       |
+| train/                  |             |
+|    approx_kl            | 0.009420482 |
+|    clip_fraction        | 0.0839      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -3.21       |
+|    explained_variance   | -0.0103     |
+|    learning_rate        | 0.0003      |
+|    loss                 | 798         |
+|    n_updates            | 40          |
+|    policy_gradient_loss | -0.0107     |
+|    value_loss           | 2.02e+03    |
+-----------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 47.7        |
+|    ep_rew_mean          | 72.9        |
+| time/                   |             |
+|    fps                  | 345         |
+|    iterations           | 10          |
+|    time_elapsed         | 59          |
+|    total_timesteps      | 20480       |
+| train/                  |             |
+|    approx_kl            | 0.008175194 |
+|    clip_fraction        | 0.0516      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -3.18       |
+|    explained_variance   | 0.0026      |
+|    learning_rate        | 0.0003      |
+|    loss                 | 1.17e+03    |
+|    n_updates            | 90          |
+|    policy_gradient_loss | -0.00693    |
+|    value_loss           | 2.13e+03    |
+-----------------------------------------
+{'steps_total': 26624, 'level': 1, 'seconds': 97, 'fps': 274.3, 'remaining': 28703, 'shaping': 0.0, 'success': 0.1, 'detection': 0.8, 'verification': 0.1, 'coverage': 0.752, 'collisions': 0.0, 'overlap': 3.3830000000000005, 'steps': 180.2, 'verified': 0.1, 'drone_first': 0.7, 'reward': -32.35999999999988, 'completion': 2.0, 'cost': 1801.9999999999998}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 49.9         |
+|    ep_rew_mean          | 91.6         |
+| time/                   |              |
+|    fps                  | 312          |
+|    iterations           | 15           |
+|    time_elapsed         | 98           |
+|    total_timesteps      | 30720        |
+| train/                  |              |
+|    approx_kl            | 0.0073348205 |
+|    clip_fraction        | 0.0556       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -3.15        |
+|    explained_variance   | 0.101        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 1.09e+03     |
+|    n_updates            | 140          |
+|    policy_gradient_loss | -0.00754     |
+|    value_loss           | 1.91e+03     |
+------------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 39.2        |
+|    ep_rew_mean          | 115         |
+| time/                   |             |
+|    fps                  | 313         |
+|    iterations           | 20          |
+|    time_elapsed         | 130         |
+|    total_timesteps      | 40960       |
+| train/                  |             |
+|    approx_kl            | 0.034632273 |
+|    clip_fraction        | 0.283       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -3.1        |
+|    explained_variance   | -0.0358     |
+|    learning_rate        | 0.0003      |
+|    loss                 | 806         |
+|    n_updates            | 190         |
+|    policy_gradient_loss | 0.000252    |
+|    value_loss           | 1.58e+03    |
+-----------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 32.6        |
+|    ep_rew_mean          | 132         |
+| time/                   |             |
+|    fps                  | 318         |
+|    iterations           | 25          |
+|    time_elapsed         | 160         |
+|    total_timesteps      | 51200       |
+| train/                  |             |
+|    approx_kl            | 0.007537991 |
+|    clip_fraction        | 0.103       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -3.03       |
+|    explained_variance   | -0.000225   |
+|    learning_rate        | 0.0003      |
+|    loss                 | 695         |
+|    n_updates            | 240         |
+|    policy_gradient_loss | -0.00928    |
+|    value_loss           | 1.13e+03    |
+-----------------------------------------
+{'steps_total': 53248, 'level': 1, 'seconds': 185, 'fps': 287.2, 'remaining': 28615, 'shaping': 0.0, 'success': 0.3, 'detection': 1.0, 'verification': 0.3, 'coverage': 0.852, 'collisions': 0.0, 'overlap': 3.6792404129793503, 'steps': 151.8, 'verified': 0.3, 'drone_first': 0.9, 'reward': 11.570000000000078, 'completion': 39.333333333333336, 'cost': 506.00000000000006}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 17.9        |
+|    ep_rew_mean          | 148         |
+| time/                   |             |
+|    fps                  | 315         |
+|    iterations           | 30          |
+|    time_elapsed         | 194         |
+|    total_timesteps      | 61440       |
+| train/                  |             |
+|    approx_kl            | 0.010362109 |
+|    clip_fraction        | 0.168       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.91       |
+|    explained_variance   | 3.9e-05     |
+|    learning_rate        | 0.0003      |
+|    loss                 | 331         |
+|    n_updates            | 290         |
+|    policy_gradient_loss | -0.0149     |
+|    value_loss           | 666         |
+-----------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 13.6        |
+|    ep_rew_mean          | 154         |
+| time/                   |             |
+|    fps                  | 316         |
+|    iterations           | 35          |
+|    time_elapsed         | 226         |
+|    total_timesteps      | 71680       |
+| train/                  |             |
+|    approx_kl            | 0.012693965 |
+|    clip_fraction        | 0.16        |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.74       |
+|    explained_variance   | -0.0226     |
+|    learning_rate        | 0.0003      |
+|    loss                 | 110         |
+|    n_updates            | 340         |
+|    policy_gradient_loss | -0.0138     |
+|    value_loss           | 271         |
+-----------------------------------------
+{'steps_total': 79872, 'level': 1, 'seconds': 266, 'fps': 300.3, 'remaining': 28534, 'shaping': 0.0, 'success': 0.9, 'detection': 1.0, 'verification': 0.9, 'coverage': 0.9480000000000001, 'collisions': 0.0, 'overlap': 4.3480952380952385, 'steps': 24.9, 'verified': 0.9, 'drone_first': 1.0, 'reward': 140.92000000000002, 'completion': 5.444444444444445, 'cost': 27.666666666666664}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 27.2        |
+|    ep_rew_mean          | 102         |
+| time/                   |             |
+|    fps                  | 321         |
+|    iterations           | 40          |
+|    time_elapsed         | 255         |
+|    total_timesteps      | 81920       |
+| train/                  |             |
+|    approx_kl            | 0.015198123 |
+|    clip_fraction        | 0.176       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.49       |
+|    explained_variance   | 0.0424      |
+|    learning_rate        | 0.0003      |
+|    loss                 | 52.9        |
+|    n_updates            | 390         |
+|    policy_gradient_loss | -0.0206     |
+|    value_loss           | 128         |
+-----------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 63.8        |
+|    ep_rew_mean          | 29.7        |
+| time/                   |             |
+|    fps                  | 325         |
+|    iterations           | 45          |
+|    time_elapsed         | 282         |
+|    total_timesteps      | 92160       |
+| train/                  |             |
+|    approx_kl            | 0.008055136 |
+|    clip_fraction        | 0.104       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.63       |
+|    explained_variance   | 0.409       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 242         |
+|    n_updates            | 440         |
+|    policy_gradient_loss | -0.011      |
+|    value_loss           | 765         |
+-----------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 44.9        |
+|    ep_rew_mean          | 102         |
+| time/                   |             |
+|    fps                  | 330         |
+|    iterations           | 50          |
+|    time_elapsed         | 309         |
+|    total_timesteps      | 102400      |
+| train/                  |             |
+|    approx_kl            | 0.014024435 |
+|    clip_fraction        | 0.181       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.59       |
+|    explained_variance   | 0.347       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 392         |
+|    n_updates            | 490         |
+|    policy_gradient_loss | -0.0169     |
+|    value_loss           | 599         |
+-----------------------------------------
+{'steps_total': 106496, 'level': 2, 'seconds': 336, 'fps': 317.0, 'remaining': 28464, 'shaping': 0.0, 'success': 0.2, 'detection': 1.0, 'verification': 0.2, 'coverage': 0.863265306122449, 'collisions': 19.7, 'overlap': 2.012482269503546, 'steps': 175.7, 'verified': 0.2, 'drone_first': 0.9, 'reward': -230.2599999999994, 'completion': 78.5, 'cost': 878.4999999999999}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 40          |
+|    ep_rew_mean          | 119         |
+| time/                   |             |
+|    fps                  | 336         |
+|    iterations           | 55          |
+|    time_elapsed         | 334         |
+|    total_timesteps      | 112640      |
+| train/                  |             |
+|    approx_kl            | 0.012655472 |
+|    clip_fraction        | 0.178       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.62       |
+|    explained_variance   | 0.281       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 247         |
+|    n_updates            | 540         |
+|    policy_gradient_loss | -0.012      |
+|    value_loss           | 558         |
+-----------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 36.8        |
+|    ep_rew_mean          | 132         |
+| time/                   |             |
+|    fps                  | 340         |
+|    iterations           | 60          |
+|    time_elapsed         | 360         |
+|    total_timesteps      | 122880      |
+| train/                  |             |
+|    approx_kl            | 0.021696966 |
+|    clip_fraction        | 0.229       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.57       |
+|    explained_variance   | 0.172       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 152         |
+|    n_updates            | 590         |
+|    policy_gradient_loss | -0.0247     |
+|    value_loss           | 418         |
+-----------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 37.2        |
+|    ep_rew_mean          | 134         |
+| time/                   |             |
+|    fps                  | 347         |
+|    iterations           | 65          |
+|    time_elapsed         | 382         |
+|    total_timesteps      | 133120      |
+| train/                  |             |
+|    approx_kl            | 0.018923061 |
+|    clip_fraction        | 0.2         |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -2.52       |
+|    explained_variance   | 0.108       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 255         |
+|    n_updates            | 640         |
+|    policy_gradient_loss | -0.0187     |
+|    value_loss           | 529         |
+-----------------------------------------
+{'steps_total': 133120, 'level': 2, 'seconds': 399, 'fps': 333.3, 'remaining': 28401, 'shaping': 0.0, 'success': 0.7, 'detection': 0.9, 'verification': 0.7, 'coverage': 0.8673469387755102, 'collisions': 0.0, 'overlap': 2.6627658114243475, 'steps': 73.0, 'verified': 0.7, 'drone_first': 0.8, 'reward': 108.39000000000001, 'completion': 18.571428571428573, 'cost': 104.28571428571429}
+{'steps_total': 142261, 'level': 2, 'seconds': 41701, 'fps': 3.4, 'remaining': 0, 'shaping': 0.0, 'success': 0.7, 'detection': 0.9, 'verification': 0.7, 'coverage': 0.9, 'collisions': 0.2, 'overlap': 2.571017740429505, 'steps': 74.2, 'verified': 0.7, 'drone_first': 0.7, 'reward': 102.61000000000001, 'completion': 20.285714285714285, 'cost': 106.00000000000001}
